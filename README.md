@@ -24,7 +24,7 @@ C#, .NET 9, WinForms. Хранение — обычные CSV-файлы, без
 ## Запуск
 
 1. Установить Visual Studio 2022 с поддержкой .NET 9 или .NET SDK 9.0.
-2. Открыть `LessonRescheduler.sln` (или `LessonRescheduler.csproj`).
+2. Открыть `LessonRescheduler.csproj`.
 3. Нажать `F5`.
 
 При старте приложение:
