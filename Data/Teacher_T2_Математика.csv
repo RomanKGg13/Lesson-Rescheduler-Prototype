@@ -1,0 +1,5 @@
+slot_id;day_of_week;start;duration;group_id
+S5;1;09:00;90;G3
+S6;3;09:00;90;G3
+S7;2;09:00;90;G4
+S8;4;09:00;90;G4
